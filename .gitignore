@@ -1,0 +1,30 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+coverage/
+
+# Estado temporário e rascunhos locais
+.temp/
+.draft/
+repomix-output*
+
+.vscode/
+node_modules/
+
+# Configurações pessoais de agente (manter settings.json e rules/ versionáveis)
+.claude/settings.local.json
+.aiignore
+.claude/
+.markdownlintignore
+.prettierignore
+
+# Python 
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Arquivos Locais
+ajsutes-repo.md
